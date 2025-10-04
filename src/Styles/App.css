@@ -1,0 +1,55 @@
+:root{
+  --bg: #0b0b0f;
+  --surface: #111216;
+  --card: #151821;
+  --text: #e6e6e6;
+  --muted: #9aa0a6;
+  --accent: #e50914; /* estilo Netflix */
+  --accent-2: #0f79af; /* toque Disney+ */
+}
+
+*{box-sizing:border-box}
+body,html,#root{height:100%; margin:0; font-family: Inter, Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:var(--text)}
+
+.app-header{
+  position:sticky; top:0; z-index:50;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 24px;
+  background:linear-gradient(180deg, rgba(0,0,0,0.8), rgba(0,0,0,0.2) 90%);
+  backdrop-filter:saturate(140%) blur(6px);
+}
+
+.brand{font-size:1.3rem; font-weight:800; letter-spacing:.4px}
+.category-nav{display:flex; gap:10px; overflow:auto; scrollbar-width:none}
+.category-nav::-webkit-scrollbar{display:none}
+.cat-btn{
+  background:linear-gradient(180deg, #1d2330, #141824);
+  color:var(--text);
+  border:1px solid rgba(255,255,255,0.08);
+  padding:8px 12px; border-radius:999px; cursor:pointer;
+  transition:transform .15s ease, box-shadow .15s ease, background .2s ease;
+}
+.cat-btn:hover{transform:translateY(-1px); box-shadow:0 6px 18px rgba(0,0,0,0.35)}
+.cat-btn:active{transform:translateY(0)}
+
+.main{max-width:1200px; margin:24px auto; padding:0 16px}
+.controls{display:flex; align-items:center; gap:12px; justify-content:space-between; flex-wrap:wrap; margin:10px 0 18px}
+.searchbar input{
+  padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.12);
+  min-width:240px; background:#0f1117; color:var(--text);
+}
+.searchbar input::placeholder{color:#737a86}
+
+.loading{text-align:center; padding:40px; color:var(--muted)}
+.empty{text-align:center; color:var(--muted); padding:30px}
+.footer{padding:24px; text-align:center; color:var(--muted); margin-top:36px}
+
+.pagination-wrapper{display:flex; gap:12px; align-items:center; justify-content:center; margin:22px 0}
+.pagination-wrapper button{
+  padding:10px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.12);
+  background:linear-gradient(180deg, #1d2330, #141824); color:var(--text); cursor:pointer;
+}
+.pagination-wrapper button:hover{border-color:rgba(229,9,20,0.6)}
+.category-note{color:var(--muted)}
