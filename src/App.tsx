@@ -75,7 +75,7 @@ function App() {
           <MovieDetails movie={selected} onClose={() => setSelected(null)} />
         )}
       </main>
-      <footer className="footer">App de películas - Trabajo de 5° semestre</footer>
+     
     </div>
   );
 }
